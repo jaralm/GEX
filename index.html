@@ -14,6 +14,11 @@
   <!-- ── Canonical ── -->
   <link rel="canonical" href="https://gammaibex.noquedaotraopcion.com/" />
 
+  <!-- ── Iconos ── -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/svg+xml" href="/favicon-nqoo.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
   <!-- ── Open Graph (LinkedIn, WhatsApp, Facebook) ── -->
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://gammaibex.noquedaotraopcion.com/" />
@@ -180,6 +185,11 @@
     }
     .header h1 { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
     .brand     { font-size: 16px; font-weight: 700; color: var(--accent); letter-spacing: .06em; }
+    .brand img { display: block; height: 22px; width: auto; }
+    .header h1 { align-items: center; }
+    .brand .logo-claro { display: none; }
+    :root[data-theme="light"] .brand .logo-oscuro { display: none; }
+    :root[data-theme="light"] .brand .logo-claro  { display: block; }
     .subbrand  { font-size: 16px; font-weight: 600; color: var(--text);   letter-spacing: .05em; }
     .dot       { color: var(--muted); font-size: 14px; }
     .title     { font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: .04em; }
@@ -747,6 +757,7 @@
       /* Header compacto */
       .header { padding: 10px 14px; }
       .brand  { font-size: 12px; }
+      .brand img { height: 17px; }
       .subbrand { font-size: 12px; }
       .dot    { font-size: 11px; }
       .title  { display: none; }
@@ -809,7 +820,7 @@
 <!-- ── Header ── -->
 <div class="header">
   <h1>
-    <span class="brand">NO QUEDA OTRA OPCIÓN</span>
+    <span class="brand"><img class="logo-oscuro" src="/logo-nqoo-blanco.svg" alt="No Queda Otra Opción" width="158" height="22" /><img class="logo-claro" src="/logo-nqoo.svg" alt="No Queda Otra Opción" width="158" height="22" /></span>
     <span class="dot">·</span>
     <span class="subbrand">MEFF</span>
     <span class="dot">·</span>
