@@ -1,147 +1,147 @@
 {
   "meta": {
-    "fecha_boletin": "03/12/26",
-    "generado": "04/12/2026 03:53"
+    "fecha_boletin": "04/12/26",
+    "generado": "05/12/2026 11:29"
   },
-  "top10_text": "=========================================================================================================\n  MEFF - TOP 10 VOLUMEN CONTRATOS  |  Boletin: 03/12/26\n=========================================================================================================\n\nFECHA_BOLETIN  ACCION        TIPO  FECHA_VENCIMIENTO  STRIKE  SPOT    VOLUMEN_CONTRATOS  POSICION_ABIERTA\n-------------  ------------  ----  -----------------  ------  ------  -----------------  ----------------\n03/12/26       SANTANDER     PUT   Dic-26             10,00   10.85   8.530              90.571          \n03/12/26       SANTANDER     PUT   Feb-27             10,00   10.85   8.500              13.500          \n03/12/26       SANTANDER     CALL  Mar-27             10,50   10.85   5.000              5.000           \n03/12/26       SANTANDER     PUT   Mar-27             10,50   10.85   5.000              5.075           \n03/12/26       CAIXABANK     CALL  Ene-27             13,00   11.41   4.302              4.302           \n03/12/26       AMADEUS       CALL  Feb-27             68,00   62.98   1.255              1.255           \n03/12/26       IBERDROLA     PUT   Jun-27             20,50   23.71   1.000                              \n03/12/26       GRIFOLS       PUT   Jun-27             11,00   9.62    110                213             \n03/12/26       GRIFOLS       CALL  Dic-26             10,00   9.62    75                 92              \n03/12/26       MINI IBEX-35  PUT   Dic-26             17.200  19,590  60                 207             \n-------------  ------------  ----  -----------------  ------  ------  -----------------  ----------------\nGenerado: 04/12/2026 03:53\n",
-  "mini_ibex_text": "=================================================================================================\n  MEFF - TOP 5 MINI IBEX-35 (CALL+PUT)  |  Boletin: 03/12/26\n=================================================================================================\n\nFECHA_BOLETIN  ACCION        TIPO  FECHA_VENCIMIENTO  STRIKE  VOLUMEN_CONTRATOS  POSICION_ABIERTA\n-------------  ------------  ----  -----------------  ------  -----------------  ----------------\n03/12/26       MINI IBEX-35  PUT   Dic-26             17.200  60                 207             \n03/12/26       MINI IBEX-35  CALL  Ene-27             20.400  12                 9               \n03/12/26       MINI IBEX-35  PUT   Feb-27             17.000  11                 11              \n03/12/26       MINI IBEX-35  PUT   Ene-27             18.200  10                 13              \n03/12/26       MINI IBEX-35  PUT   Ene-27             18.000  10                 15              \n-------------  ------------  ----  -----------------  ------  -----------------  ----------------\n  Spot MINI IBEX-35: 19,590\nGenerado: 04/12/2026 03:53\n",
+  "top10_text": "=========================================================================================================\n  MEFF - TOP 10 VOLUMEN CONTRATOS  |  Boletin: 04/12/26\n=========================================================================================================\n\nFECHA_BOLETIN  ACCION        TIPO  FECHA_VENCIMIENTO  STRIKE  SPOT    VOLUMEN_CONTRATOS  POSICION_ABIERTA\n-------------  ------------  ----  -----------------  ------  ------  -----------------  ----------------\n04/12/26       TELEFONICA    PUT   Dic-27             2,90    3.40    300.000            330.000         \n04/12/26       TELEFONICA    PUT   Dic-27             3,40    3.40    150.000            165.025         \n04/12/26       CAIXABANK     CALL  Dic-26             11,50   11.26   6.000              3.526           \n04/12/26       CAIXABANK     PUT   Dic-26             11,50   11.26   6.000              3.516           \n04/12/26       IBERDROLA     CALL  Dic-26             24,00   23.82   2.500              7.504           \n04/12/26       IBERDROLA     PUT   Dic-26             21,50   23.82   2.500              2.523           \n04/12/26       REPSOL        PUT   Dic-26             28,00   28.77   2.319              3.203           \n04/12/26       REPSOL        PUT   Dic-26             26,00   28.77   2.316              25.179          \n04/12/26       MINI IBEX-35  PUT   Ene-27             18.850  19,466  200                                \n04/12/26       CELLNEX       CALL  Dic-30             30,00   25.90   200                320             \n-------------  ------------  ----  -----------------  ------  ------  -----------------  ----------------\nGenerado: 05/12/2026 11:29\n",
+  "mini_ibex_text": "=================================================================================================\n  MEFF - TOP 5 MINI IBEX-35 (CALL+PUT)  |  Boletin: 04/12/26\n=================================================================================================\n\nFECHA_BOLETIN  ACCION        TIPO  FECHA_VENCIMIENTO  STRIKE  VOLUMEN_CONTRATOS  POSICION_ABIERTA\n-------------  ------------  ----  -----------------  ------  -----------------  ----------------\n04/12/26       MINI IBEX-35  PUT   Ene-27             18.850  200                                \n04/12/26       MINI IBEX-35  CALL  Feb-27             20.900  10                 11              \n04/12/26       MINI IBEX-35  PUT   Dic-26             19.300  8                  119             \n04/12/26       MINI IBEX-35  PUT   Mar-27             19.600  8                  14              \n04/12/26       MINI IBEX-35  PUT   Dic-26             19.200  6                  149             \n-------------  ------------  ----  -----------------  ------  -----------------  ----------------\n  Spot MINI IBEX-35: 19,466\nGenerado: 05/12/2026 11:29\n",
   "top10_data": [
     {
-      "fecha_boletin": "03/12/26",
-      "accion": "SANTANDER",
+      "fecha_boletin": "04/12/26",
+      "accion": "TELEFONICA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "strike": "10,00",
-      "volumen_contratos": "8.530",
-      "posicion_abierta": "90.571"
+      "fecha_vencimiento": "Dic-27",
+      "strike": "2,90",
+      "volumen_contratos": "300.000",
+      "posicion_abierta": "330.000"
     },
     {
-      "fecha_boletin": "03/12/26",
-      "accion": "SANTANDER",
+      "fecha_boletin": "04/12/26",
+      "accion": "TELEFONICA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Feb-27",
-      "strike": "10,00",
-      "volumen_contratos": "8.500",
-      "posicion_abierta": "13.500"
+      "fecha_vencimiento": "Dic-27",
+      "strike": "3,40",
+      "volumen_contratos": "150.000",
+      "posicion_abierta": "165.025"
     },
     {
-      "fecha_boletin": "03/12/26",
-      "accion": "SANTANDER",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Mar-27",
-      "strike": "10,50",
-      "volumen_contratos": "5.000",
-      "posicion_abierta": "5.000"
-    },
-    {
-      "fecha_boletin": "03/12/26",
-      "accion": "SANTANDER",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Mar-27",
-      "strike": "10,50",
-      "volumen_contratos": "5.000",
-      "posicion_abierta": "5.075"
-    },
-    {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
-      "fecha_vencimiento": "Ene-27",
-      "strike": "13,00",
-      "volumen_contratos": "4.302",
-      "posicion_abierta": "4.302"
+      "fecha_vencimiento": "Dic-26",
+      "strike": "11,50",
+      "volumen_contratos": "6.000",
+      "posicion_abierta": "3.526"
     },
     {
-      "fecha_boletin": "03/12/26",
-      "accion": "AMADEUS",
+      "fecha_boletin": "04/12/26",
+      "accion": "CAIXABANK",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Dic-26",
+      "strike": "11,50",
+      "volumen_contratos": "6.000",
+      "posicion_abierta": "3.516"
+    },
+    {
+      "fecha_boletin": "04/12/26",
+      "accion": "IBERDROLA",
       "tipo": "CALL",
-      "fecha_vencimiento": "Feb-27",
-      "strike": "68,00",
-      "volumen_contratos": "1.255",
-      "posicion_abierta": "1.255"
+      "fecha_vencimiento": "Dic-26",
+      "strike": "24,00",
+      "volumen_contratos": "2.500",
+      "posicion_abierta": "7.504"
     },
     {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Jun-27",
-      "strike": "20,50",
-      "volumen_contratos": "1.000",
+      "fecha_vencimiento": "Dic-26",
+      "strike": "21,50",
+      "volumen_contratos": "2.500",
+      "posicion_abierta": "2.523"
+    },
+    {
+      "fecha_boletin": "04/12/26",
+      "accion": "REPSOL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Dic-26",
+      "strike": "28,00",
+      "volumen_contratos": "2.319",
+      "posicion_abierta": "3.203"
+    },
+    {
+      "fecha_boletin": "04/12/26",
+      "accion": "REPSOL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Dic-26",
+      "strike": "26,00",
+      "volumen_contratos": "2.316",
+      "posicion_abierta": "25.179"
+    },
+    {
+      "fecha_boletin": "04/12/26",
+      "accion": "MINI IBEX-35",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Ene-27",
+      "strike": "18.850",
+      "volumen_contratos": "200",
       "posicion_abierta": ""
     },
     {
-      "fecha_boletin": "03/12/26",
-      "accion": "GRIFOLS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Jun-27",
-      "strike": "11,00",
-      "volumen_contratos": "110",
-      "posicion_abierta": "213"
-    },
-    {
-      "fecha_boletin": "03/12/26",
-      "accion": "GRIFOLS",
+      "fecha_boletin": "04/12/26",
+      "accion": "CELLNEX",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "strike": "10,00",
-      "volumen_contratos": "75",
-      "posicion_abierta": "92"
-    },
-    {
-      "fecha_boletin": "03/12/26",
-      "accion": "MINI IBEX-35",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "strike": "17.200",
-      "volumen_contratos": "60",
-      "posicion_abierta": "207"
+      "fecha_vencimiento": "Dic-30",
+      "strike": "30,00",
+      "volumen_contratos": "200",
+      "posicion_abierta": "320"
     }
   ],
   "mini_ibex_data": [
     {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "strike": "17.200",
-      "volumen_contratos": "60",
-      "posicion_abierta": "207"
+      "fecha_vencimiento": "Ene-27",
+      "strike": "18.850",
+      "volumen_contratos": "200",
+      "posicion_abierta": ""
     },
     {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
-      "fecha_vencimiento": "Ene-27",
-      "strike": "20.400",
-      "volumen_contratos": "12",
-      "posicion_abierta": "9"
-    },
-    {
-      "fecha_boletin": "03/12/26",
-      "accion": "MINI IBEX-35",
-      "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "strike": "17.000",
-      "volumen_contratos": "11",
+      "strike": "20.900",
+      "volumen_contratos": "10",
       "posicion_abierta": "11"
     },
     {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
-      "fecha_vencimiento": "Ene-27",
-      "strike": "18.200",
-      "volumen_contratos": "10",
-      "posicion_abierta": "13"
+      "fecha_vencimiento": "Dic-26",
+      "strike": "19.300",
+      "volumen_contratos": "8",
+      "posicion_abierta": "119"
     },
     {
-      "fecha_boletin": "03/12/26",
+      "fecha_boletin": "04/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
-      "fecha_vencimiento": "Ene-27",
-      "strike": "18.000",
-      "volumen_contratos": "10",
-      "posicion_abierta": "15"
+      "fecha_vencimiento": "Mar-27",
+      "strike": "19.600",
+      "volumen_contratos": "8",
+      "posicion_abierta": "14"
+    },
+    {
+      "fecha_boletin": "04/12/26",
+      "accion": "MINI IBEX-35",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Dic-26",
+      "strike": "19.200",
+      "volumen_contratos": "6",
+      "posicion_abierta": "149"
     }
   ]
 }
