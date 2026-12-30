@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "29/12/2026 10:24",
+  "ultima_actualizacion": "30/12/2026 10:16",
   "num_dias": 20,
   "acciones": [
     "ACCIONA",
@@ -235,7 +235,8 @@
       "Feb-27",
       "Mar-27",
       "Jun-27",
-      "Sep-27"
+      "Sep-27",
+      "Dic-27"
     ],
     "EBRO FOODS": [
       "Dic-26",
@@ -102965,23 +102966,31 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 40.0
+      "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ACCIONA",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -102989,15 +102998,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 16.0
+      "posicion_abierta": 18.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -103005,23 +103014,23 @@
       "posicion_abierta": 19.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACCIONA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 166.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 6.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "ACCIONA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -103029,31 +103038,23 @@
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 88.0
+      "posicion_abierta": 93.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACCIONA ENERGIA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 57.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACCIONA ENERGIA",
+      "fecha_boletin": "29/12/26",
+      "accion": "ACCIONA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 33.0
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA ENERGIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -103061,7 +103062,7 @@
       "posicion_abierta": 13.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA ENERGIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -103069,7 +103070,7 @@
       "posicion_abierta": 19.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACCIONA ENERGIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -103077,15 +103078,7 @@
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACERINOX",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 6.0,
-      "posicion_abierta": 320.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -103093,23 +103086,31 @@
       "posicion_abierta": 21.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
+      "posicion_abierta": 12.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "ACERINOX",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 166.0
+      "posicion_abierta": 179.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -103117,15 +103118,15 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 836.0
+      "posicion_abierta": 842.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -103133,23 +103134,15 @@
       "posicion_abierta": 157.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACERINOX",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 568.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3150.0
+      "posicion_abierta": 3155.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
@@ -103157,31 +103150,31 @@
       "posicion_abierta": 16.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 5.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 384.0
+      "posicion_abierta": 405.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 769.0
+      "posicion_abierta": 795.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -103189,15 +103182,15 @@
       "posicion_abierta": 208.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 887.0
+      "volumen_contratos": 20.0,
+      "posicion_abierta": 942.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACERINOX",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -103205,47 +103198,47 @@
       "posicion_abierta": 138.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACS",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1291.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 618.0
+      "posicion_abierta": 620.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 11.0
+      "posicion_abierta": 35.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ACS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 24.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 112.0
+      "posicion_abierta": 114.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 596.0
+      "volumen_contratos": 18.0,
+      "posicion_abierta": 625.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -103253,47 +103246,39 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 101.0
+      "posicion_abierta": 103.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ACS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1129.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 301.0
+      "posicion_abierta": 321.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 20.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 40.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 18.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -103301,7 +103286,7 @@
       "posicion_abierta": 587.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -103309,15 +103294,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 323.0
+      "volumen_contratos": 20.0,
+      "posicion_abierta": 373.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -103325,23 +103310,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ACS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 120.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 172.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "AENA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 104.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -103349,15 +103326,15 @@
       "posicion_abierta": 66.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 1.0,
+      "volumen_contratos": 0.0,
       "posicion_abierta": 100.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
@@ -103365,103 +103342,95 @@
       "posicion_abierta": 55.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 258.0
+      "posicion_abierta": 257.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 39.0
+      "posicion_abierta": 40.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 24.0
+      "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "AENA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 517.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "AENA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 92.0
+      "posicion_abierta": 94.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 592.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 599.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AENA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "ALLIANZ",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ALMIRALL",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 7.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "ALMIRALL",
+      "fecha_boletin": "29/12/26",
+      "accion": "AENA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4.0
+      "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "AMADEUS",
+      "fecha_boletin": "29/12/26",
+      "accion": "AIR LIQUID",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2115.0
+      "posicion_abierta": 591.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "AIRBUS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 729.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -103469,15 +103438,23 @@
       "posicion_abierta": 54.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3655.0
+      "posicion_abierta": 3784.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "AMADEUS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1330.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -103485,7 +103462,7 @@
       "posicion_abierta": 327.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -103493,15 +103470,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1075.0
+      "posicion_abierta": 1638.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -103509,15 +103486,7 @@
       "posicion_abierta": 68.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "AMADEUS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 4183.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -103525,7 +103494,7 @@
       "posicion_abierta": 137.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -103533,23 +103502,31 @@
       "posicion_abierta": 16.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
+      "posicion_abierta": 85.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "AMADEUS",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 3.0,
       "posicion_abierta": 28.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1538.0
+      "posicion_abierta": 1572.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -103557,15 +103534,15 @@
       "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 897.0
+      "posicion_abierta": 1076.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -103573,15 +103550,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 51.0
+      "posicion_abierta": 52.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "AMADEUS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -103589,15 +103566,7 @@
       "posicion_abierta": 12.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ARCELORMITTAL",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 387.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -103605,15 +103574,23 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 164.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 211.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ARCELORMITTAL",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 7.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -103621,15 +103598,15 @@
       "posicion_abierta": 153.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 273.0
+      "posicion_abierta": 288.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -103637,15 +103614,7 @@
       "posicion_abierta": 223.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ARCELORMITTAL",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 384.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -103653,7 +103622,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -103661,47 +103630,63 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4.0
+      "posicion_abierta": 55.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ARCELORMITTAL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 5.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 44.0
+      "posicion_abierta": 47.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ARCELORMITTAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 204.0
+      "posicion_abierta": 221.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ARCELORMITTAL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 2.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 56.0
+      "posicion_abierta": 14.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 94.0
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -103709,15 +103694,15 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 95.0
+      "fecha_vencimiento": "Dic-27",
+      "volumen_contratos": 15.0,
+      "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -103725,7 +103710,7 @@
       "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ATRESMEDIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -103733,15 +103718,7 @@
       "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "B.SABADELL",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 701.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
@@ -103749,39 +103726,31 @@
       "posicion_abierta": 27.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 197.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 200.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 335.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 377.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 382.0
+      "posicion_abierta": 418.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "B.SABADELL",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 711.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -103789,31 +103758,39 @@
       "posicion_abierta": 4569.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 2.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 72.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "B.SABADELL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 23.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 65.0
+      "posicion_abierta": 165.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1881.0
+      "posicion_abierta": 1892.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -103821,103 +103798,103 @@
       "posicion_abierta": 3099.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "B.SABADELL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 317.0
+      "posicion_abierta": 518.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 145.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 29.0
+      "posicion_abierta": 128.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 29.0
+      "posicion_abierta": 38.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "CALL",
-      "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 201.0,
-      "posicion_abierta": 232.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 231.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 36.0,
-      "posicion_abierta": 4663.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1075.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 6.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "BANKINTER",
-      "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 4.0,
+      "volumen_contratos": 0.0,
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Jun-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 258.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Mar-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 233.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 25.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Dic-27",
+      "volumen_contratos": 6.0,
+      "posicion_abierta": 1085.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 19.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "BANKINTER",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 17.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1226.0
+      "posicion_abierta": 1232.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1095.0
+      "posicion_abierta": 1091.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -103925,7 +103902,7 @@
       "posicion_abierta": 369.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BANKINTER",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -103933,31 +103910,23 @@
       "posicion_abierta": 29.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "BBVA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 102.0,
-      "posicion_abierta": 18877.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 21039.0
+      "posicion_abierta": 20969.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 27.0
+      "posicion_abierta": 107.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -103965,23 +103934,31 @@
       "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 10.0,
-      "posicion_abierta": 326.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 5883.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "BBVA",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 299.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 22021.0
+      "posicion_abierta": 22082.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -103989,31 +103966,31 @@
       "posicion_abierta": 8629.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 2.0,
-      "posicion_abierta": 27375.0
+      "posicion_abierta": 27493.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1550.0
+      "posicion_abierta": 1554.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 10.0,
-      "posicion_abierta": 674.0
+      "volumen_contratos": 15.0,
+      "posicion_abierta": 1918.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -104021,39 +103998,31 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "BBVA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 40.0,
-      "posicion_abierta": 245711.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 96149.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 100155.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5121.0
+      "posicion_abierta": 5233.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5158.0
+      "posicion_abierta": 6673.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -104061,23 +104030,31 @@
       "posicion_abierta": 1500.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 15.0,
-      "posicion_abierta": 397.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 14183.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "BBVA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 106.0,
+      "posicion_abierta": 239.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 44960.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 45042.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -104085,23 +104062,23 @@
       "posicion_abierta": 18601.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2750.0
+      "posicion_abierta": 6750.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 107011.0
+      "posicion_abierta": 107146.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -104109,15 +104086,15 @@
       "posicion_abierta": 926.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 11668.0
+      "posicion_abierta": 11691.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "BBVA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -104125,31 +104102,15 @@
       "posicion_abierta": 213.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "BNP PARIBAS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "CAIXABANK",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 8361.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 22.0
+      "posicion_abierta": 23.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -104157,23 +104118,31 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 456.0,
-      "posicion_abierta": 842.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 7315.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "CAIXABANK",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 40.0,
+      "posicion_abierta": 65.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 786.0
+      "posicion_abierta": 836.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -104181,15 +104150,15 @@
       "posicion_abierta": 1900.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 994.0
+      "volumen_contratos": 10.0,
+      "posicion_abierta": 7554.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -104197,23 +104166,15 @@
       "posicion_abierta": 468.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "CAIXABANK",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 16.0,
-      "posicion_abierta": 8129.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2342.0
+      "posicion_abierta": 2359.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -104221,7 +104182,7 @@
       "posicion_abierta": 15450.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
@@ -104229,63 +104190,63 @@
       "posicion_abierta": 16000.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 27.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 18.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "CAIXABANK",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 24.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 12676.0
+      "posicion_abierta": 12691.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1150.0
+      "posicion_abierta": 1160.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 27534.0
+      "posicion_abierta": 34052.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 6.0
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CAIXABANK",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 17409.0
+      "posicion_abierta": 17418.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "CELLNEX",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 4524.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -104293,15 +104254,15 @@
       "posicion_abierta": 3595.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 75.0
+      "posicion_abierta": 450.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -104309,31 +104270,31 @@
       "posicion_abierta": 1260.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-30",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 120.0
+      "posicion_abierta": 550.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 8.0
+      "posicion_abierta": 23.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 29.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -104341,7 +104302,7 @@
       "posicion_abierta": 2259.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -104349,71 +104310,71 @@
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 819.0
+      "posicion_abierta": 825.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 59.0
+      "posicion_abierta": 159.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 355.0
+      "posicion_abierta": 356.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 75.0
+      "posicion_abierta": 275.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "CELLNEX",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 8706.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 205.0
+      "posicion_abierta": 210.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 18.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 49.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "CELLNEX",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 19.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2743.0
+      "posicion_abierta": 2751.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -104421,31 +104382,31 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 508.0
+      "volumen_contratos": 3.0,
+      "posicion_abierta": 518.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 227.0
+      "posicion_abierta": 230.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 77.0
+      "posicion_abierta": 94.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CELLNEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -104453,15 +104414,15 @@
       "posicion_abierta": 75.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 23.0
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -104469,31 +104430,23 @@
       "posicion_abierta": 43.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 11.0
+      "posicion_abierta": 23.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 21.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "CIE AUTOMOTIVE",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 9.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
@@ -104501,7 +104454,15 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "CIE AUTOMOTIVE",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -104509,15 +104470,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 33.0
+      "posicion_abierta": 67.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "CIE AUTOMOTIVE",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -104525,23 +104486,31 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 81.0
+      "fecha_vencimiento": "Dic-27",
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "COLONIAL",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 4.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
+      "posicion_abierta": 74.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -104549,47 +104518,55 @@
       "posicion_abierta": 72.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3019.0
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "COLONIAL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 504.0
+      "posicion_abierta": 693.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 811.0
+      "posicion_abierta": 497.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "COLONIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 21.0
+      "volumen_contratos": 200.0,
+      "posicion_abierta": 424.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4.0
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -104597,23 +104574,23 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 6.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "EBRO FOODS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
       "posicion_abierta": 7.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "EBRO FOODS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 2.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
@@ -104621,7 +104598,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "EBRO FOODS",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 4.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -104629,31 +104614,31 @@
       "posicion_abierta": 8.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "EBRO FOODS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENAGAS",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_boletin": "29/12/26",
+      "accion": "EBRO FOODS",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1262.0
+      "posicion_abierta": 13.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 42.0
+      "posicion_abierta": 69.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -104661,23 +104646,31 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 37.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 17.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ENAGAS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 16.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 132.0
+      "posicion_abierta": 230.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -104685,87 +104678,87 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1550.0
+      "posicion_abierta": 1190.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 222.0
+      "posicion_abierta": 266.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENAGAS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1663.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 4103.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 7107.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ENAGAS",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 24.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 215.0
+      "posicion_abierta": 234.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 201.0
+      "volumen_contratos": 10.0,
+      "posicion_abierta": 214.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1143.0
+      "posicion_abierta": 1185.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 348.0
+      "posicion_abierta": 350.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENAGAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 717.0
+      "posicion_abierta": 739.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -104773,7 +104766,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -104781,7 +104774,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -104789,15 +104782,15 @@
       "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 13.0
+      "volumen_contratos": 9.0,
+      "posicion_abierta": 58.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -104805,23 +104798,7 @@
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENCE",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 17.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENCE",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENCE",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -104829,39 +104806,31 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENDESA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 205.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 31.0
+      "posicion_abierta": 510.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 13.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1430.0
+      "posicion_abierta": 1436.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -104869,39 +104838,39 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 226.0
+      "posicion_abierta": 237.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2603.0
+      "posicion_abierta": 2773.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 440.0
+      "posicion_abierta": 465.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 236.0
+      "posicion_abierta": 237.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -104909,15 +104878,7 @@
       "posicion_abierta": 551.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENDESA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 385.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -104925,7 +104886,7 @@
       "posicion_abierta": 210.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -104933,15 +104894,23 @@
       "posicion_abierta": 16.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "ENDESA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 5.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 75.0
+      "posicion_abierta": 85.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -104949,15 +104918,15 @@
       "posicion_abierta": 1760.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 253.0
+      "posicion_abierta": 248.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -104965,7 +104934,7 @@
       "posicion_abierta": 905.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -104973,23 +104942,15 @@
       "posicion_abierta": 338.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "ENDESA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 465.0
+      "posicion_abierta": 470.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ENEL",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -104997,7 +104958,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
@@ -105005,7 +104966,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -105013,7 +104974,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -105021,7 +104982,7 @@
       "posicion_abierta": 200.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -105029,15 +104990,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "FCC",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 23.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
@@ -105045,7 +104998,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -105053,7 +105006,7 @@
       "posicion_abierta": 430.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -105061,7 +105014,7 @@
       "posicion_abierta": 1213.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FCC",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -105069,71 +105022,63 @@
       "posicion_abierta": 226.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "FERROVIAL",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 570.0,
-      "posicion_abierta": 7671.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1075.0
+      "posicion_abierta": 1076.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4075.0
+      "posicion_abierta": 4175.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 91.0
+      "posicion_abierta": 791.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 3000.0,
-      "posicion_abierta": 3015.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 3040.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 125.0
+      "posicion_abierta": 225.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 861.0
+      "posicion_abierta": 2862.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
-      "volumen_contratos": 25.0,
+      "volumen_contratos": 0.0,
       "posicion_abierta": 226.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -105141,127 +105086,103 @@
       "posicion_abierta": 100.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 50.0
+      "posicion_abierta": 225.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "FERROVIAL",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 87.0,
-      "posicion_abierta": 3030.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 601.0
+      "posicion_abierta": 1226.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3500.0
+      "posicion_abierta": 3400.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 600.0
+      "volumen_contratos": 7.0,
+      "posicion_abierta": 634.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "FERROVIAL",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 599.0
+      "posicion_abierta": 650.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 252.0
+      "posicion_abierta": 277.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1054.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 1035.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 330.0
+      "posicion_abierta": 405.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 178.0
+      "posicion_abierta": 269.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FERROVIAL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 176.0
+      "posicion_abierta": 475.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "FLUIDRA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FLUIDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 7.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "FLUIDRA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1181.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "FLUIDRA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 22.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "FLUIDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -105269,31 +105190,31 @@
       "posicion_abierta": 36.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "GRIFOLS",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 8.0,
-      "posicion_abierta": 4872.0
+      "fecha_boletin": "29/12/26",
+      "accion": "FLUIDRA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 27.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 324.0
+      "posicion_abierta": 329.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 35.0
+      "posicion_abierta": 47.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -105301,31 +105222,39 @@
       "posicion_abierta": 8.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 301.0
+      "volumen_contratos": 215.0,
+      "posicion_abierta": 963.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "GRIFOLS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 924.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 2804.0
+      "volumen_contratos": 3.0,
+      "posicion_abierta": 2858.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 60.0
+      "posicion_abierta": 65.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-30",
@@ -105333,47 +105262,55 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "GRIFOLS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Jun-31",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 2.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1989.0
+      "volumen_contratos": 207.0,
+      "posicion_abierta": 1979.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
+      "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "GRIFOLS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Mar-29",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 4.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 174.0
+      "posicion_abierta": 314.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "GRIFOLS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 4140.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 517.0
+      "posicion_abierta": 747.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -105381,7 +105318,7 @@
       "posicion_abierta": 33.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
@@ -105389,7 +105326,7 @@
       "posicion_abierta": 8.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -105397,31 +105334,31 @@
       "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 63.0
+      "posicion_abierta": 198.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 88.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1945.0
+      "posicion_abierta": 2520.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -105429,7 +105366,7 @@
       "posicion_abierta": 28.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-29",
@@ -105437,7 +105374,7 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-31",
@@ -105445,15 +105382,15 @@
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3211.0
+      "posicion_abierta": 3563.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -105461,23 +105398,15 @@
       "posicion_abierta": 528.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "GRIFOLS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 112.0
+      "posicion_abierta": 639.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "HBX",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 20.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "HBX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -105485,7 +105414,7 @@
       "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "HBX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -105493,15 +105422,7 @@
       "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "HBX",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "HBX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -105509,23 +105430,15 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "IAG",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 3111.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4162.0
+      "posicion_abierta": 4113.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -105533,7 +105446,7 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -105541,39 +105454,47 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 47.0
+      "posicion_abierta": 88.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "IAG",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 23.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 147.0
+      "volumen_contratos": 450.0,
+      "posicion_abierta": 607.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 6680.0
+      "posicion_abierta": 6602.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -105581,7 +105502,7 @@
       "posicion_abierta": 8.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -105589,87 +105510,71 @@
       "posicion_abierta": 59.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "IAG",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1839.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 19086.0
+      "posicion_abierta": 19082.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "volumen_contratos": 10.0,
+      "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 85.0
+      "volumen_contratos": 450.0,
+      "posicion_abierta": 630.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 50.0
+      "posicion_abierta": 51.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4929.0
+      "posicion_abierta": 5018.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 35.0
+      "posicion_abierta": 36.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IAG",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 30.0
+      "volumen_contratos": 70.0,
+      "posicion_abierta": 100.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "IBERDROLA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 11846.0,
-      "posicion_abierta": 76573.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 65652.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 68152.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -105677,7 +105582,7 @@
       "posicion_abierta": 5580.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -105685,39 +105590,47 @@
       "posicion_abierta": 10031.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-30",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 245.0
+      "posicion_abierta": 345.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 430.0
+      "posicion_abierta": 6615.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "IBERDROLA",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 117.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 100.0,
-      "posicion_abierta": 12925.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 36660.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 7526.0
+      "posicion_abierta": 7513.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-30",
@@ -105725,15 +105638,15 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1875.0
+      "volumen_contratos": 8.0,
+      "posicion_abierta": 9053.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -105741,39 +105654,31 @@
       "posicion_abierta": 204.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 9.0,
-      "posicion_abierta": 10704.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10768.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 133.0
+      "posicion_abierta": 102.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "IBERDROLA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 4.0,
-      "posicion_abierta": 372765.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 158255.0
+      "posicion_abierta": 160755.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -105781,7 +105686,7 @@
       "posicion_abierta": 9001.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
@@ -105789,7 +105694,7 @@
       "posicion_abierta": 409.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -105797,23 +105702,31 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 4.0,
-      "posicion_abierta": 11891.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 12057.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "IBERDROLA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 236.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 100.0,
-      "posicion_abierta": 34621.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 57686.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -105821,15 +105734,15 @@
       "posicion_abierta": 2301.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 5490.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 143635.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -105837,39 +105750,39 @@
       "posicion_abierta": 204.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 44023.0
+      "posicion_abierta": 44161.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "INDITEX",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_boletin": "29/12/26",
+      "accion": "IBERDROLA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 6489.0
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 889.0
+      "posicion_abierta": 893.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 492.0
+      "posicion_abierta": 517.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -105877,23 +105790,31 @@
       "posicion_abierta": 220.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "INDITEX",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 2935.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 151.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 838.0
+      "posicion_abierta": 1146.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -105901,31 +105822,31 @@
       "posicion_abierta": 250.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1150.0
+      "volumen_contratos": 30.0,
+      "posicion_abierta": 1265.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 402.0
+      "posicion_abierta": 403.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 80.0
+      "posicion_abierta": 180.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -105933,15 +105854,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "INDITEX",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 19.0,
-      "posicion_abierta": 7332.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -105949,15 +105862,15 @@
       "posicion_abierta": 3681.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 25.0
+      "posicion_abierta": 100.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
@@ -105965,31 +105878,31 @@
       "posicion_abierta": 220.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1005.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 1012.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 1.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 155.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3355.0
+      "posicion_abierta": 3566.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -105997,15 +105910,15 @@
       "posicion_abierta": 100.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4141.0
+      "posicion_abierta": 4150.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -106013,31 +105926,23 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDITEX",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 112.0
+      "posicion_abierta": 114.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "INDRA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 958.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -106045,39 +105950,39 @@
       "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 53.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 111.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 53.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 22.0
+      "posicion_abierta": 29.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 100.0
+      "posicion_abierta": 107.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -106085,15 +105990,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 19.0
+      "posicion_abierta": 17.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -106101,15 +106006,7 @@
       "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "INDRA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 40.0,
-      "posicion_abierta": 604.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -106117,31 +106014,39 @@
       "posicion_abierta": 527.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 14.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 68.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "INDRA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 40.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 77.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 84.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 110.0
+      "posicion_abierta": 105.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -106149,15 +106054,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 46.0
+      "posicion_abierta": 61.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "INDRA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -106165,47 +106070,55 @@
       "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "ING",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 878.0
+      "posicion_abierta": 20.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "LABORAT. ROVI",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 14.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 17.0
+      "posicion_abierta": 39.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 29.0
+      "posicion_abierta": 33.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "LABORAT. ROVI",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 31.0,
-      "posicion_abierta": 1620.0
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -106213,15 +106126,15 @@
       "posicion_abierta": 47.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 31.0
+      "posicion_abierta": 38.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "LABORAT. ROVI",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -106229,15 +106142,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MAPFRE",
+      "fecha_boletin": "29/12/26",
+      "accion": "LVMH",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 78.0
+      "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -106245,39 +106158,47 @@
       "posicion_abierta": 747.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 600.0
+      "volumen_contratos": 15.0,
+      "posicion_abierta": 618.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "MAPFRE",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 25.0,
+      "posicion_abierta": 35.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 39.0
+      "posicion_abierta": 42.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 107.0
+      "posicion_abierta": 121.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 263.0
+      "posicion_abierta": 73.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -106285,15 +106206,15 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 28.0
+      "posicion_abierta": 41.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
@@ -106301,7 +106222,7 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -106309,31 +106230,23 @@
       "posicion_abierta": 33.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3023.0
+      "posicion_abierta": 3027.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MAPFRE",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 13.0
+      "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MELIA HOTELS",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 67.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
@@ -106341,7 +106254,7 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -106349,7 +106262,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -106357,23 +106270,15 @@
       "posicion_abierta": 2360.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MELIA HOTELS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 41.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -106381,7 +106286,7 @@
       "posicion_abierta": 2.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MELIA HOTELS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -106389,15 +106294,15 @@
       "posicion_abierta": 304.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 390.0,
-      "posicion_abierta": 15412.0
+      "fecha_vencimiento": "Dic-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 6.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
@@ -106405,7 +106310,15 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "MERLIN",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 2.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -106413,63 +106326,55 @@
       "posicion_abierta": 3026.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 12557.0
+      "posicion_abierta": 12552.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
-      "volumen_contratos": 4000.0,
+      "volumen_contratos": 0.0,
       "posicion_abierta": 4030.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 20.0
+      "posicion_abierta": 22.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MERLIN",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 513.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 5000.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 5010.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 10.0,
-      "posicion_abierta": 20.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 12.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 4.0,
+      "volumen_contratos": 0.0,
       "posicion_abierta": 4.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -106477,39 +106382,31 @@
       "posicion_abierta": 3253.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 12754.0
+      "posicion_abierta": 17759.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MERLIN",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 369.0
+      "posicion_abierta": 500.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MINI IBEX-35",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 682.0,
-      "posicion_abierta": 47000.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 8020.0
+      "posicion_abierta": 8026.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
@@ -106517,7 +106414,7 @@
       "posicion_abierta": 1800.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -106525,103 +106422,103 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 105.0,
-      "posicion_abierta": 966.0
+      "volumen_contratos": 22.0,
+      "posicion_abierta": 1299.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "volumen_contratos": 7.0,
+      "posicion_abierta": 403.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 24.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 61.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "MINI IBEX-35",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Jun-28",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 20.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 10929.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 11032.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 97.0
+      "posicion_abierta": 106.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 118.0
+      "posicion_abierta": 119.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "MINI IBEX-35",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 242.0,
-      "posicion_abierta": 29341.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 8119.0
+      "volumen_contratos": 3.0,
+      "posicion_abierta": 8138.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1800.0
+      "posicion_abierta": 1830.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 6.0,
-      "posicion_abierta": 226.0
+      "volumen_contratos": 7.0,
+      "posicion_abierta": 719.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 212.0
+      "volumen_contratos": 19.0,
+      "posicion_abierta": 315.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 96.0
+      "posicion_abierta": 104.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -106629,7 +106526,7 @@
       "posicion_abierta": 192.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-29",
@@ -106637,7 +106534,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-31",
@@ -106645,111 +106542,111 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 11105.0
+      "volumen_contratos": 9.0,
+      "posicion_abierta": 11205.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 205.0
+      "posicion_abierta": 221.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "MINI IBEX-35",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4.0
+      "posicion_abierta": 68.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "NATURGY",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 905.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "posicion_abierta": 276.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 168.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 215.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "NATURGY",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 25.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 933.0
+      "posicion_abierta": 1239.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 826.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 849.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 175.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 179.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "NATURGY",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 2524.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 97.0
+      "posicion_abierta": 98.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 9.0
+      "posicion_abierta": 19.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "NATURGY",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 3.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 24.0
+      "posicion_abierta": 20.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -106757,39 +106654,39 @@
       "posicion_abierta": 95.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 700.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 711.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "NATURGY",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 98.0
+      "posicion_abierta": 110.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "OBRASCON HUARTE",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 201.0
+      "fecha_boletin": "29/12/26",
+      "accion": "NATURGY",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-28",
+      "volumen_contratos": 4.0,
+      "posicion_abierta": 12.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "OBRASCON HUARTE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1000.0
+      "posicion_abierta": 1075.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "OBRASCON HUARTE",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -106797,7 +106694,7 @@
       "posicion_abierta": 900.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "OBRASCON HUARTE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -106805,7 +106702,7 @@
       "posicion_abierta": 300.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "OBRASCON HUARTE",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -106813,71 +106710,55 @@
       "posicion_abierta": 60.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "PHARMA MAR",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Mar-27",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "CALL",
-      "fecha_vencimiento": "Sep-27",
+      "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 25.0,
-      "posicion_abierta": 14.0
+      "fecha_vencimiento": "Dic-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 14.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 34.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 15.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 11.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PHARMA MAR",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 7.0
+      "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "PUIG",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 188.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
@@ -106885,71 +106766,71 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 16.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 25.0
+      "posicion_abierta": 26.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 11.0
+      "posicion_abierta": 16.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "PUIG",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 3160.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 476.0
+      "volumen_contratos": 4.0,
+      "posicion_abierta": 493.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "PUIG",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 4.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "volumen_contratos": 8.0,
+      "posicion_abierta": 35.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 450.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 441.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -106957,15 +106838,15 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 385.0
+      "posicion_abierta": 393.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -106973,47 +106854,47 @@
       "posicion_abierta": 143.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "PUIG",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 25.0
+      "posicion_abierta": 37.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "REDEIA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 474.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 319.0
+      "posicion_abierta": 331.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 28.0
+      "posicion_abierta": 34.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "REDEIA",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 2.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 10.0,
-      "posicion_abierta": 173.0
+      "volumen_contratos": 50.0,
+      "posicion_abierta": 234.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -107021,15 +106902,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 437.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 490.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -107037,23 +106918,15 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 179.0
+      "posicion_abierta": 189.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "REDEIA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 640.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -107061,7 +106934,7 @@
       "posicion_abierta": 37.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -107069,63 +106942,55 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 16.0
+      "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 154.0
+      "posicion_abierta": 155.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 517.0
+      "posicion_abierta": 518.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REDEIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 77.0
+      "posicion_abierta": 76.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "REPSOL",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 18.0,
-      "posicion_abierta": 42159.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 43172.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 43400.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4285.0
+      "posicion_abierta": 4286.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -107133,47 +106998,47 @@
       "posicion_abierta": 3230.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-30",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 4500.0
+      "posicion_abierta": 6100.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 3.0,
-      "posicion_abierta": 3126.0
+      "posicion_abierta": 3183.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 8.0
+      "volumen_contratos": 2.0,
+      "posicion_abierta": 139.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1679.0
+      "volumen_contratos": 23.0,
+      "posicion_abierta": 1774.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 6574.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 6575.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-29",
@@ -107181,23 +107046,23 @@
       "posicion_abierta": 33.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 11.0,
-      "posicion_abierta": 8042.0
+      "volumen_contratos": 19.0,
+      "posicion_abierta": 8446.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 11816.0
+      "posicion_abierta": 11817.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-29",
@@ -107205,55 +107070,47 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 8329.0
+      "volumen_contratos": 30.0,
+      "posicion_abierta": 8378.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3786.0
+      "posicion_abierta": 3787.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "REPSOL",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 177286.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 148520.0
+      "posicion_abierta": 148581.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 89086.0
+      "posicion_abierta": 89173.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 84831.0
+      "posicion_abierta": 84832.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -107261,31 +107118,31 @@
       "posicion_abierta": 6000.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 1.0,
-      "posicion_abierta": 464.0
+      "posicion_abierta": 776.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 34104.0
+      "posicion_abierta": 34126.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -107293,7 +107150,7 @@
       "posicion_abierta": 13728.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-29",
@@ -107301,39 +107158,39 @@
       "posicion_abierta": 140.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 5679.0
+      "volumen_contratos": 15.0,
+      "posicion_abierta": 6753.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3910.0
+      "posicion_abierta": 3912.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 10.0
+      "posicion_abierta": 30.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2328.0
+      "posicion_abierta": 2354.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "REPSOL",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -107341,23 +107198,15 @@
       "posicion_abierta": 644.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "SACYR",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 142.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 25.0
+      "posicion_abierta": 20085.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -107365,7 +107214,7 @@
       "posicion_abierta": 65.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -107373,7 +107222,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -107381,15 +107230,15 @@
       "posicion_abierta": 80.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 1165.0
+      "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -107397,7 +107246,7 @@
       "posicion_abierta": 1443.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -107405,7 +107254,7 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SACYR",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -107413,55 +107262,55 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "SANTANDER",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 5510.0,
-      "posicion_abierta": 116121.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 147491.0
+      "posicion_abierta": 148164.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 33017.0
+      "posicion_abierta": 42517.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "SANTANDER",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Dic-31",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 50.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 14.0,
-      "posicion_abierta": 831.0
+      "volumen_contratos": 1.0,
+      "posicion_abierta": 14348.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 14.0,
-      "posicion_abierta": 14.0
+      "volumen_contratos": 7.0,
+      "posicion_abierta": 1566.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 52220.0
+      "posicion_abierta": 53225.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
@@ -107469,15 +107318,15 @@
       "posicion_abierta": 6666.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 100204.0
+      "volumen_contratos": 25.0,
+      "posicion_abierta": 107020.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -107485,15 +107334,15 @@
       "posicion_abierta": 11486.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 14386.0
+      "posicion_abierta": 19469.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -107501,39 +107350,31 @@
       "posicion_abierta": 168.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "SANTANDER",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 398599.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 315980.0
+      "volumen_contratos": 4.0,
+      "posicion_abierta": 328033.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 96553.0
+      "posicion_abierta": 96790.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 44410.0
+      "posicion_abierta": 61810.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-30",
@@ -107541,55 +107382,55 @@
       "posicion_abierta": 10243.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 32.0,
-      "posicion_abierta": 810.0
+      "volumen_contratos": 30.0,
+      "posicion_abierta": 1282.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 46.0
+      "volumen_contratos": 4.0,
+      "posicion_abierta": 206854.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 130635.0
+      "volumen_contratos": 30.0,
+      "posicion_abierta": 131007.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 45435.0
+      "posicion_abierta": 49434.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-29",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5000.0
+      "posicion_abierta": 14500.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 137928.0
+      "volumen_contratos": 7.0,
+      "posicion_abierta": 141625.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -107597,7 +107438,7 @@
       "posicion_abierta": 24168.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-29",
@@ -107605,15 +107446,15 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 39609.0
+      "volumen_contratos": 89.0,
+      "posicion_abierta": 44906.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SANTANDER",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
@@ -107621,15 +107462,31 @@
       "posicion_abierta": 10683.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "SOLARIA",
+      "fecha_boletin": "29/12/26",
+      "accion": "SAP",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 5.0,
-      "posicion_abierta": 51.0
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1161.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "SCHNEIDER ELECTRIC",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 540.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "SIEMENS",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 504.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
@@ -107637,15 +107494,15 @@
       "posicion_abierta": 17.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -107653,7 +107510,7 @@
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -107661,39 +107518,39 @@
       "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 25.0
+      "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 11.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 883.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 5.0
+      "posicion_abierta": 6.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 35.0
+      "posicion_abierta": 205.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -107701,7 +107558,7 @@
       "posicion_abierta": 35.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "SOLARIA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -107709,47 +107566,39 @@
       "posicion_abierta": 25.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "TECNICAS REUNIDAS",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 86.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 2.0,
-      "posicion_abierta": 27.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 32.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 1.0,
-      "posicion_abierta": 1.0
+      "volumen_contratos": 5.0,
+      "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 16.0
+      "posicion_abierta": 19.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 1.0
+      "volumen_contratos": 6.0,
+      "posicion_abierta": 7.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -107757,7 +107606,7 @@
       "posicion_abierta": 45.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -107765,15 +107614,7 @@
       "posicion_abierta": 35.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "TECNICAS REUNIDAS",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 15.0,
-      "posicion_abierta": 89.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
@@ -107781,15 +107622,23 @@
       "posicion_abierta": 6.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 26.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "TECNICAS REUNIDAS",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 5.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -107797,7 +107646,7 @@
       "posicion_abierta": 10.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -107805,7 +107654,7 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -107813,7 +107662,7 @@
       "posicion_abierta": 6.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TECNICAS REUNIDAS",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
@@ -107821,31 +107670,23 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "TELEFONICA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 429305.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 79695.0
+      "posicion_abierta": 80681.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 43739.0
+      "posicion_abierta": 43728.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-29",
@@ -107853,7 +107694,7 @@
       "posicion_abierta": 606.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Dic-30",
@@ -107861,39 +107702,39 @@
       "posicion_abierta": 13.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 62.0
+      "posicion_abierta": 302.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 2000.0
+      "posicion_abierta": 2313.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 73855.0
+      "posicion_abierta": 74946.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 525.0
+      "posicion_abierta": 521.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-29",
@@ -107901,7 +107742,7 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-30",
@@ -107909,7 +107750,7 @@
       "posicion_abierta": 400.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-31",
@@ -107917,31 +107758,39 @@
       "posicion_abierta": 50.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 31910.0
+      "posicion_abierta": 157167.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 951.0
+      "posicion_abierta": 952.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "TELEFONICA",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Mar-29",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 41.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 448.0
+      "posicion_abierta": 464.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-28",
@@ -107949,31 +107798,23 @@
       "posicion_abierta": 51.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "TELEFONICA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 95.0,
-      "posicion_abierta": 320033.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
-      "volumen_contratos": 10.0,
-      "posicion_abierta": 102974.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 598590.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 73058.0
+      "posicion_abierta": 73108.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-29",
@@ -107981,39 +107822,47 @@
       "posicion_abierta": 150.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
-      "volumen_contratos": 3.0,
-      "posicion_abierta": 37.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 55.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "TELEFONICA",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 76.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 36562.0
+      "posicion_abierta": 36793.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 10028.0
+      "posicion_abierta": 10103.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 9.0,
-      "posicion_abierta": 26540.0
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 26386.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -108021,63 +107870,31 @@
       "posicion_abierta": 164.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 20289.0
+      "posicion_abierta": 20445.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "TELEFONICA",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 50.0
+      "posicion_abierta": 111.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "UNICAJA",
+      "fecha_boletin": "29/12/26",
+      "accion": "TOTAL",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 148.0
+      "posicion_abierta": 2064.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "UNICAJA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Feb-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "UNICAJA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "UNICAJA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 39.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
-      "accion": "VIDRALA",
-      "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 6.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VIDRALA",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -108085,15 +107902,7 @@
       "posicion_abierta": 15.0
     },
     {
-      "fecha_boletin": "30/11/26",
-      "accion": "VIDRALA",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 7.0
-    },
-    {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VIDRALA",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
@@ -108101,15 +107910,31 @@
       "posicion_abierta": 14.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "CALL",
-      "fecha_vencimiento": "Dic-26",
+      "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
       "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
+      "accion": "VISCOFAN",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Ene-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "VISCOFAN",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Feb-27",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 1.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "CALL",
       "fecha_vencimiento": "Jun-27",
@@ -108117,7 +107942,7 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-27",
@@ -108125,7 +107950,7 @@
       "posicion_abierta": 7.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "CALL",
       "fecha_vencimiento": "Mar-28",
@@ -108133,7 +107958,7 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "CALL",
       "fecha_vencimiento": "Sep-27",
@@ -108141,23 +107966,23 @@
       "posicion_abierta": 9.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
-      "tipo": "PUT",
-      "fecha_vencimiento": "Dic-26",
+      "tipo": "CALL",
+      "fecha_vencimiento": "Sep-28",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 96.0
+      "posicion_abierta": 3.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 8.0
+      "posicion_abierta": 17.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Dic-28",
@@ -108165,23 +107990,23 @@
       "posicion_abierta": 1.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Ene-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 19.0
+      "posicion_abierta": 27.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Feb-27",
       "volumen_contratos": 1.0,
-      "posicion_abierta": 2.0
+      "posicion_abierta": 8.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-27",
@@ -108189,7 +108014,7 @@
       "posicion_abierta": 24.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Jun-28",
@@ -108197,15 +108022,15 @@
       "posicion_abierta": 5.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-27",
-      "volumen_contratos": 0.0,
-      "posicion_abierta": 55.0
+      "volumen_contratos": 3.0,
+      "posicion_abierta": 57.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Mar-28",
@@ -108213,12 +108038,20 @@
       "posicion_abierta": 7.0
     },
     {
-      "fecha_boletin": "30/11/26",
+      "fecha_boletin": "29/12/26",
       "accion": "VISCOFAN",
       "tipo": "PUT",
       "fecha_vencimiento": "Sep-27",
       "volumen_contratos": 0.0,
-      "posicion_abierta": 3.0
+      "posicion_abierta": 9.0
+    },
+    {
+      "fecha_boletin": "29/12/26",
+      "accion": "VISCOFAN",
+      "tipo": "PUT",
+      "fecha_vencimiento": "Sep-28",
+      "volumen_contratos": 0.0,
+      "posicion_abierta": 10.0
     }
   ]
 }
